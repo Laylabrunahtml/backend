@@ -36,3 +36,6 @@ if(nome === 'layla'){
 }else{
     console.log('Login incorreto!')
 }
+
+// Estrutura Escolha
+let opcao = prompt()
